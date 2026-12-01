@@ -1,0 +1,26 @@
+From: =?utf-8?b?0J7Qu9C10LMg0JTRgNC+0LfQtNC+0LI=?= <o.drozdov@example.ru>
+Subject: =?utf-8?b?0KLQtdGF0L3QuNGH0LXRgdC60L7QtSDQt9Cw0LTQsNC90LjQtSDQvdCw?=
+ =?utf-8?b?INCx0L7RgtCw?=
+MIME-Version: 1.0
+To: zayavki@example.ru
+Date: Mon, 30 Nov 2026 11:00:00 +0300
+Message-ID: <a4@example.ru>
+Content-Type: multipart/mixed; boundary="===============6247309985248224562=="
+
+--===============6247309985248224562==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+0JTQvtCx0YDRi9C5INC00LXQvdGMLCDQv9GA0LjQutC70LDQtNGL0LLQsNGOINCi0JcuINCd0YPQ
+ttC90LAg0YbQtdC90LAg0Lgg0YHRgNC+0LouCgrQntC70LXQswrQkNCeIMKr0KHQtdCy0LXRgC3Q
+odC10YDQstC40YHCuworNyA5OTkgMDAwLTMxLTMxCg==
+
+--===============6247309985248224562==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="TZ-bot.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQgZGVtbw==
+
+--===============6247309985248224562==--
